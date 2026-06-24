@@ -1,3 +1,4 @@
 # dianavetisyan-Qwallity-homework
 Homework
-Just simple text!
+The other branch's new text! That is after Merge
+
